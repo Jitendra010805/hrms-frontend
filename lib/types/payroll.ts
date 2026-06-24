@@ -1,0 +1,20 @@
+export type PayslipItem = {
+	id: string;
+	userId: string;
+	fullName: string;
+	payPeriodStart: string;
+	payPeriodEnd: string;
+	payDate: string;
+	currency: string;
+	country: string;
+	baseSalary: number;
+	hra: number;
+	allowances: number;
+	taxDeductions: number;
+	providentFund: number;
+	socialSecurity: number;
+	medicare: number;
+	grossSalary: number;
+	netSalary: number;
+	status: string;
+};
